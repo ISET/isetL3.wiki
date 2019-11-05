@@ -1,4 +1,4 @@
-The isetL3 repository software implements work described in this patent: [Learning of Image Processing Pipeline for Digital Imaging Devices](https://patents.google.com/patent/US20120307116) and this published paper
+The isetL3 repository software implements work described in this patent: [Learning of Image Processing Pipeline for Digital Imaging Devices](https://patents.google.com/patent/US20120307116) and this [published paper](10.1109/TIP.2017.2713942)
 ```
 Learning the Image Processing Pipeline (2017). 
 H. Jiang, Q. Tian, J. E. Farrell, B. Wandell
